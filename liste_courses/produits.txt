@@ -1,0 +1,4 @@
+pomme, 100, 1
+champignon, 200, 0.5
+poire, 50, 0.9
+pain, 50, 1.5
